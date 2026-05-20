@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaviya S — Full Stack Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Kaviya S — Full Stack Developer & Computer Science Student passionate about building scalable web applications and IoT solutions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVIGATION ─────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        </span>KAVIYA.S</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ───────────────────────────────────── -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Internships &amp; Projects
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient-text">Kaviya S</span>
+      </h1>
+      <p class="hero-subtitle typewriter" id="typewriter"></p>
+      <p class="hero-desc">
+        B.Tech Computer Science &amp; Business Systems student at KIT Coimbatore,
+        passionate about building scalable web applications, exploring IoT systems,
+        and solving algorithmic challenges.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary" id="view-work-btn">View My Work</a>
+        <a href="#contact" class="btn btn-outline" id="contact-btn">Get In Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">90+</span>
+          <span class="stat-label">LeetCode Problems</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">450+</span>
+          <span class="stat-label">CodeChef Problems</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">8.06</span>
+          <span class="stat-label">Current CGPA</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+      </div>
+      <span>Scroll down</span>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ──────────────────────────────────── -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// who I am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card" id="about-edu">
+          <div class="about-icon">🎓</div>
+          <h3>Education</h3>
+          <p class="about-school">KIT — Kalaignarkarunanidhi Institute of Technology</p>
+          <p class="about-degree">B.Tech — Computer Science &amp; Business Systems</p>
+          <p class="about-year">2024 – 2028 &nbsp;|&nbsp; II Year</p>
+          <div class="cgpa-bar">
+            <span class="cgpa-label">CGPA</span>
+            <div class="bar-track">
+              <div class="bar-fill" style="width:80.6%"></div>
+            </div>
+            <span class="cgpa-val">8.06 / 10</span>
+          </div>
+          <div class="coursework">
+            <span class="course-tag">DBMS</span>
+            <span class="course-tag">IoT</span>
+            <span class="course-tag">OS</span>
+            <span class="course-tag">Full Stack Dev</span>
+          </div>
+        </div>
+
+        <div class="about-card glass-card" id="about-profile">
+          <div class="about-icon">👩‍💻</div>
+          <h3>Profile</h3>
+          <p>I'm a second-year Computer Science student who loves turning ideas into real-world applications. From building e-commerce platforms to IoT-powered smart classrooms, I enjoy the full journey from design to deployment.</p>
+          <p style="margin-top:1rem;">I'm also an active competitive programmer, consistently solving algorithmic problems and participating in hackathons.</p>
+          <div class="coding-platforms">
+            <div class="platform-badge" id="leetcode-badge">
+              <span class="platform-icon">⚡</span>
+              <div>
+                <span class="platform-name">LeetCode</span>
+                <span class="platform-stat">Rating: 1255 | Top 95.5%</span>
+              </div>
+            </div>
+            <div class="platform-badge" id="codechef-badge">
+              <span class="platform-icon">🏆</span>
+              <div>
+                <span class="platform-name">CodeChef</span>
+                <span class="platform-stat">Rating: 990 | 450+ problems</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-card glass-card" id="about-cocurricular">
+          <div class="about-icon">🎭</div>
+          <h3>Co-Curricular</h3>
+          <ul class="activity-list">
+            <li>
+              <span class="activity-dot"></span>
+              <div>
+                <strong>Secretary</strong>, Dance &amp; Music Club (2023–2024) — Coordinated events, managed team communication, and supported cultural activities.
+              </div>
+            </li>
+            <li>
+              <span class="activity-dot"></span>
+              <div>
+                <strong>Event Coordinator</strong>, Udhayam (KIT) — Coordinated an event with 100+ participants, managed planning, logistics, and team coordination.
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ─────────────────────────────────── -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// what I use</span>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category glass-card" id="skill-programming">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">💻</span> Programming
+          </h3>
+          <div class="skill-chips">
+            <div class="skill-chip" data-level="intermediate">
+              <span class="chip-icon">☕</span> Java (OOP)
+            </div>
+            <div class="skill-chip" data-level="intermediate">
+              <span class="chip-icon">🐍</span> Python
+            </div>
+            <div class="skill-chip" data-level="basic">
+              <span class="chip-icon">⚙️</span> C/C++ (Basics)
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" id="skill-web">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">🌐</span> Web Development
+          </h3>
+          <div class="skill-chips">
+            <div class="skill-chip" data-level="intermediate">
+              <span class="chip-icon">🔖</span> HTML
+            </div>
+            <div class="skill-chip" data-level="intermediate">
+              <span class="chip-icon">🎨</span> CSS
+            </div>
+            <div class="skill-chip" data-level="intermediate">
+              <span class="chip-icon">⚡</span> JavaScript
+            </div>
+            <div class="skill-chip" data-level="intermediate">
+              <span class="chip-icon">🍃</span> Spring Boot
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" id="skill-tools">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">🛠️</span> Tools &amp; Tech
+          </h3>
+          <div class="skill-chips">
+            <div class="skill-chip" data-level="intermediate">
+              <span class="chip-icon">🐙</span> Git &amp; GitHub
+            </div>
+            <div class="skill-chip" data-level="intermediate">
+              <span class="chip-icon">📡</span> IoT / ESP32
+            </div>
+            <div class="skill-chip" data-level="intermediate">
+              <span class="chip-icon">💻</span> VS Code
+            </div>
+            <div class="skill-chip" data-level="intermediate">
+              <span class="chip-icon">📊</span> Excel
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" id="skill-db">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">🗄️</span> Database
+          </h3>
+          <div class="skill-chips">
+            <div class="skill-chip" data-level="intermediate">
+              <span class="chip-icon">🐬</span> MySQL
+            </div>
+            <div class="skill-chip" data-level="intermediate">
+              <span class="chip-icon">📦</span> Maven
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card full-width" id="skill-soft">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">🤝</span> Soft Skills
+          </h3>
+          <div class="skill-chips">
+            <div class="skill-chip soft">Dynamic Leadership</div>
+            <div class="skill-chip soft">Communication</div>
+            <div class="skill-chip soft">Decision Making</div>
+            <div class="skill-chip soft">Team Collaboration</div>
+            <div class="skill-chip soft">Event Management</div>
+            <div class="skill-chip soft">Problem Solving</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ───────────────────────────────── -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// what I've built</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card glass-card" id="project-todo">
+          <div class="project-top">
+            <div class="project-icon">📝</div>
+            <div class="project-links">
+              <span class="project-status">Completed</span>
+            </div>
+          </div>
+          <h3 class="project-title">To-Do List Application</h3>
+          <p class="project-desc">
+            A task management application built with Java and Maven to efficiently
+            organize and track daily activities with core CRUD operations.
+          </p>
+          <ul class="project-highlights">
+            <li>Implemented task creation, updating, and deletion</li>
+            <li>Designed intuitive UI for improved usability</li>
+            <li>Applied OOP design principles throughout</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">Maven</span>
+            <span class="tech-tag">OOP</span>
+          </div>
+        </article>
+
+        <article class="project-card glass-card featured" id="project-kkart">
+          <div class="featured-label">Featured</div>
+          <div class="project-top">
+            <div class="project-icon">🛒</div>
+            <div class="project-links">
+              <span class="project-status">Completed</span>
+            </div>
+          </div>
+          <h3 class="project-title">K Kart — E-Commerce Web App</h3>
+          <p class="project-desc">
+            A full-stack e-commerce platform built with Spring Boot featuring secure
+            authentication, shopping cart, and scalable backend architecture.
+          </p>
+          <ul class="project-highlights">
+            <li>Secure user authentication &amp; authorization</li>
+            <li>Interactive shopping cart &amp; checkout flows</li>
+            <li>Optimized product listing &amp; order management</li>
+            <li>Scalable backend for real-world e-commerce</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">Spring Boot</span>
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">MySQL</span>
+            <span class="tech-tag">HTML/CSS</span>
+          </div>
+        </article>
+
+        <article class="project-card glass-card" id="project-iot">
+          <div class="project-top">
+            <div class="project-icon">🏫</div>
+            <div class="project-links">
+              <span class="project-status ongoing">Ongoing</span>
+            </div>
+          </div>
+          <h3 class="project-title">Smart Classroom Energy Monitor</h3>
+          <p class="project-desc">
+            An IoT-based smart classroom system using ESP32-CAM and PIR sensors
+            for automated energy control via motion detection.
+          </p>
+          <ul class="project-highlights">
+            <li>ESP32-CAM + PIR sensor for presence detection</li>
+            <li>Automatic lights/fans control via relay modules</li>
+            <li>Cloud-based real-time energy usage dashboard</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">ESP32</span>
+            <span class="tech-tag">IoT</span>
+            <span class="tech-tag">PIR Sensor</span>
+            <span class="tech-tag">Cloud</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ─────────────────────────────── -->
+  <section class="section section-dark" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// where I've worked</span>
+        <h2 class="section-title">Experience</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item" id="exp-learnlogicify">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Full Stack Development Trainee</h3>
+                <p class="timeline-company">Learnlogicify Technologies</p>
+              </div>
+              <span class="timeline-date">Dec 2025</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Completed an intensive offline Full Stack Development training program.</li>
+              <li>Used Git and GitHub for version control, managing repositories, and team collaboration.</li>
+              <li>Gained hands-on experience in building and deploying web applications.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tech-tag">Git</span>
+              <span class="tech-tag">GitHub</span>
+              <span class="tech-tag">Full Stack</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CERTIFICATIONS ─────────────────────────── -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// credentials</span>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card glass-card" id="cert-java11">
+          <div class="cert-logo infosys">INF</div>
+          <div class="cert-info">
+            <h4>Java 11 Essentials</h4>
+            <p>Infosys Springboard</p>
+          </div>
+          <span class="cert-badge">✓</span>
+        </div>
+        <div class="cert-card glass-card" id="cert-python1">
+          <div class="cert-logo cisco">CSC</div>
+          <div class="cert-info">
+            <h4>Python Essentials 1 &amp; 2</h4>
+            <p>CISCO Networking Academy</p>
+          </div>
+          <span class="cert-badge">✓</span>
+        </div>
+        <div class="cert-card glass-card" id="cert-java-nptel">
+          <div class="cert-logo nptel">NPT</div>
+          <div class="cert-info">
+            <h4>Programming in Java</h4>
+            <p>NPTEL — IIT Kharagpur</p>
+          </div>
+          <span class="cert-badge elite">🥈 Elite Silver</span>
+        </div>
+        <div class="cert-card glass-card" id="cert-cybersec">
+          <div class="cert-logo cisco">CSC</div>
+          <div class="cert-info">
+            <h4>Introduction to Cybersecurity</h4>
+            <p>CISCO</p>
+          </div>
+          <span class="cert-badge">✓</span>
+        </div>
+        <div class="cert-card glass-card" id="cert-ai">
+          <div class="cert-logo infosys">INF</div>
+          <div class="cert-info">
+            <h4>AI Primer Certification</h4>
+            <p>Infosys Springboard</p>
+          </div>
+          <span class="cert-badge">✓</span>
+        </div>
+        <div class="cert-card glass-card" id="cert-ds">
+          <div class="cert-logo cisco">CSC</div>
+          <div class="cert-info">
+            <h4>Introduction to Data Science</h4>
+            <p>CISCO</p>
+          </div>
+          <span class="cert-badge">✓</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ACHIEVEMENTS ───────────────────────────── -->
+  <section class="section section-dark" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// milestones</span>
+        <h2 class="section-title">Achievements</h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card glass-card" id="ach-nptel">
+          <div class="ach-icon">🥈</div>
+          <h3>NPTEL Elite Silver</h3>
+          <p>Secured Elite Silver certification in "Programming in Java" from IIT Kharagpur, ranked among elite-Silver certified candidates.</p>
+        </div>
+        <div class="achievement-card glass-card" id="ach-advaitah">
+          <div class="ach-icon">🏆</div>
+          <h3>Overall Championship</h3>
+          <p>Participated in ADVAITA'25 at Avinashilingam Institute — secured 1st place in Electro Memory &amp; Overall Championship.</p>
+        </div>
+        <div class="achievement-card glass-card" id="ach-hackathon">
+          <div class="ach-icon">⚡</div>
+          <h3>Hackathon Warrior</h3>
+          <p>Participated in 24-hour and 36-hour Hackathons at Kalaignarkarunanidhi Institute of Technology, Coimbatore.</p>
+        </div>
+        <div class="achievement-card glass-card" id="ach-leetcode">
+          <div class="ach-icon">🧩</div>
+          <h3>LeetCode Milestone</h3>
+          <p>Max rating 1255 · Solved 90+ problems · Top 95.5% globally · Highest Rank: 1,596,969.</p>
+        </div>
+        <div class="achievement-card glass-card" id="ach-codechef">
+          <div class="ach-icon">⭐</div>
+          <h3>CodeChef Enthusiast</h3>
+          <p>Max rating 990 · 1 Star · Solved 450+ problems · Division 4 competitor.</p>
+        </div>
+        <div class="achievement-card glass-card" id="ach-python">
+          <div class="ach-icon">🐍</div>
+          <h3>Python Specialist</h3>
+          <p>Earned Python Essentials 1 &amp; 2 certifications from Cisco &amp; OpenEDG, building a strong backend foundation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ────────────────────────────────── -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// let's connect</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-desc">I'm always open to new opportunities, collaborations, and interesting conversations. Feel free to reach out!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info glass-card" id="contact-info-card">
+          <h3>Contact Details</h3>
+          <div class="contact-items">
+            <a href="mailto:kit28.24bcb026@gmail.com" class="contact-item" id="contact-email">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">kit28.24bcb026@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:8122091414" class="contact-item" id="contact-phone">
+              <div class="contact-icon">📱</div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91 8122091414</span>
+              </div>
+            </a>
+            <div class="contact-item" id="contact-location">
+              <div class="contact-icon">📍</div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Coimbatore, Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/kaviyaranjitham" class="social-link" id="github-link" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/kaviya-s-b69936333?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link" id="linkedin-link" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card" id="contact-form" onsubmit="handleSubmit(event)">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Let's collaborate!" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="submit-btn">
+            Send Message 🚀
+          </button>
+          <p class="form-note" id="form-status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          </span>KAVIYA.S</span>
+        </div>
+        <p class="footer-text">Designed &amp; Built by <strong>Kaviya S</strong> · 2026</p>
+        <p class="footer-sub">B.Tech CSBS · KIT Coimbatore</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

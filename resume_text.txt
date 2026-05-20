@@ -1,0 +1,56 @@
+﻿--- Page 1 ---
+KAVIYA S
+COIMBATORE | kit28.24bcb026@gmail.com | 8122091414 | Kaviya.S | kaviyaranjitham
+EDUCATION
+KIT ΓÇô Kalaignarkarunanidhi Institute of Technology ΓÇô Coimbatore , India. 2024 ΓÇô 2028
+B.Tech. Computer Science and Business Systems, II-year Current CGPA: 8.06/10.0
+Coursework : Database Management Systems, Internet of Things, Operating Systems, & Full Stack Development.
+EXPERIENCE
+∩é╖ Full Stack Development Trainee, Learnlogicify Technologies (offline) December 2025.
+∩é╖ Used Git and GitHub for version control, managing repositories, and team collaboration..
+PROJECTS
+To-Do List Application
+1. Developed a task management application using Java and Maven to efficiently organize and track daily activities.
+2. Implemented core CRUD operations, including task creation, updating, and deletion.
+3. Designed a simple, intuitive user interface to improve usability and user experience.
+K Kart ΓÇô E-Commerce Web Application
+1. Built a full-stack e-commerce application using Spring Boot, supporting efficient product management and order processing.
+2. Developed secure authentication and an interactive shopping cart to improve user experience.
+3. Optimized workflows for product listing, cart management, and checkout processes.
+4. Acquired hands-on experience in scalable backend systems and real-world e-commerce architecture
+Smart Classroom Energy Monitoring System (IoT Project ) ΓÇô ongoing project
+1. Developed an IoT-based smart classroom system using ESP32-CAM and PIR sensors for automated energy control.
+2. Implemented motion and object detection to accurately detect human presence.
+3. Designed automatic ON/OFF control of lights and fans using relay modules.
+4. Built a cloud-based dashboard for real-time monitoring of energy usage.
+.
+NON-TECHNICAL SKILLS:,
+TECHNICAL SKILLS:
+Dynamic leadership , Communication , Decision making,
+Programming: Python, Java ΓÇô OOPS, C/C++(Basics). Good teamwork and collaboration
+Tools: IOT, Excel, VSCODE, Github.
+Database Management : MySQL | Web Development: HTML, CSS &
+JavaScript.
+CERTIFICATIONS & COURSES:
+∩é╖ Infosys | Springboard - Java 11 Essentials.
+CO-CURRICULARACTIVITIES: ∩é╖ CISCO - Python essentials 1 & 2.
+Secretary, Dance & Music Club (2023 ΓÇô 2024) ΓÇô Coordinated events, ∩é╖ NPTEL ΓÇô Programming in Java.
+managed team communication, and supported cultural activities. ∩é╖ CISCO ΓÇô Introduction to Cybersecurity.
+Event Coordinator, Udhayam (KIT) ΓÇô Coordinated an event with 100+ ∩é╖ Infosys | Springboard ΓÇô Artificial Intelligence Primer Certification
+participants ,Managed event planning, logistics, and team coordination. ∩é╖ CISCO ΓÇô Introduction to Data Science.
+Leetcode : Max rating ΓÇô 1255 | Solved problems: 90+ | Top : 95.5 % globally | Highest Rank: 1,596,969
+Codechef : Max rating - 990 | Position: 1 Star | Problems: 450+ | Division: 4
+ACHIEVEMENTS:
+∩é╖ NPTEL Elite Silver Certification: Secured Silver certification in "Programming in Java" from IIT Kharagpur, ranked among elite-Silver
+certified candidates.
+∩é╖ Specialized Java Certifications: Completed "Java 11 Essentials" (Infosys Springboard), mastering advanced OOP concepts and efficient
+framework usage.
+∩é╖ Python Specialist: Earned "Python Essentials 1 & 2" certifications from Cisco Networking Academy & OpenEDG, establishing a strong
+foundation in backend logic.
+∩é╖ Participated in ADVAITAΓÇÖ25 hosted by Avinashilingam Institute for Home Science and Higher Education for Women, securing 1st place in Electro
+Memory and achieving the Overall Championship.
+∩é╖ Participated in 24 hours Hackathons and 36 hours Hackathons at Kalaignarkarunanidhi Institute of Technology, Coimbatore
+SOFT SKILLS:
+∩é╖ Good at team collaboration & Leading team in a dynamic way.
+∩é╖ I have strong management skills that help me to organize tasks and lead work effectively.
+∩é╖ I had organised meetings and have been co-ordinated various events.
